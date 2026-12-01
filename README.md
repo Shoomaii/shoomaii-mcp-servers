@@ -4,6 +4,8 @@ Eight hosted **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcon
 
 > This repository hosts the official documentation, client setup snippets, and [Official MCP Registry](https://registry.modelcontextprotocol.io) manifests (`server.json`) for Shoomaii's live remote MCP servers on Apify.
 
+> **Need an MCP server for your own API?** I build them to order. See [Custom MCP servers](#custom-mcp-servers-for-your-api).
+
 ## Live Remote MCP Servers
 
 | Server | MCP Endpoint (Streamable HTTP) | MCP Tool(s) | Apify Store | Registry Manifest |
@@ -101,6 +103,24 @@ Auto-discover SaaS `/pricing` pages and deterministically extract structured pla
 - **Store:** https://apify.com/shoomaii/saas-pricing-monitor
 
 ---
+
+## Custom MCP Servers for Your API
+
+The servers above are built and run by the same person who will build yours. If you want Claude, Cursor or another AI agent to use your own API, database or internal tool, I can build the MCP server for it.
+
+| Package | Price | What you get |
+|---|---|---|
+| **Connect** | $75 | Set up and test one existing MCP server in one AI client, **or** a local server with up to 2 read-only tools for one API |
+| **Custom server** | $195 | One server for one API, database or tool: up to 5 tools, API key auth, tested in 2 AI clients |
+| **Hosted & listed** | $450 | Up to 8 tools, hosted on your own Cloudflare or Apify account, optional Official MCP Registry listing and pay-per-call billing |
+
+Every build includes:
+- TypeScript (official MCP SDK) or Python, with full source you own
+- Read-only tools by default; write actions only where you approve them
+- Credentials kept in environment variables, never in code
+- A test report covering each tool, a setup guide and config snippets for your clients
+
+**To start:** [open a custom build request](https://github.com/Shoomaii/shoomaii-mcp-servers/issues/new?template=custom-mcp-server.yml) describing what the AI should connect to and do. The issue is public, so leave out keys and confidential details; we'll agree scope there and move the rest to a private channel. You can pay through Fiverr, Contra or a direct invoice.
 
 ## Authentication & Billing
 

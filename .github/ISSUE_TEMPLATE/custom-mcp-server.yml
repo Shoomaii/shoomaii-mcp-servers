@@ -1,0 +1,64 @@
+name: Custom MCP server request
+description: Ask for an MCP server built for your own API, database or tool.
+title: "[Custom build] "
+labels: ["custom-build"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is **public**. Describe the work in general terms only. Do not post API keys, passwords, internal URLs, customer data or anything confidential. We'll move private details to a private channel once we agree on scope.
+  - type: input
+    id: system
+    attributes:
+      label: What should the AI connect to?
+      description: The API, database or tool, with a link to public docs if there are any.
+      placeholder: "e.g. Our REST API (OpenAPI spec available), Postgres, Airtable"
+    validations:
+      required: true
+  - type: textarea
+    id: actions
+    attributes:
+      label: What should the AI be able to do?
+      description: List the actions. Mark any that create, change or delete data.
+      placeholder: |
+        - search orders by customer or date
+        - get one invoice
+        - (write) create a support ticket
+    validations:
+      required: true
+  - type: checkboxes
+    id: clients
+    attributes:
+      label: Which AI clients will you use?
+      options:
+        - label: Claude Desktop / Claude Code
+        - label: Cursor
+        - label: VS Code / Windsurf
+        - label: Other (say which below)
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Where should it run?
+      options:
+        - Locally on my computer
+        - Hosted on my Cloudflare account
+        - Hosted on my Apify account
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Rough budget
+      options:
+        - "Connect: $75 (set up 1 existing server, or 2 read-only tools)"
+        - "Custom server: $195 (up to 5 tools)"
+        - "Hosted & listed: $450 (up to 8 tools, hosting, registry, billing)"
+        - Not sure / bigger project
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: Anything else, and how should we follow up?
+      description: Deadline, preferred language (TypeScript or Python), or the platform you'd like to pay through (Fiverr, Contra or direct invoice).
