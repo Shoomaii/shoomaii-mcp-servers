@@ -106,19 +106,20 @@ Auto-discover SaaS `/pricing` pages and deterministically extract structured pla
 
 ## Custom MCP Servers for Your API
 
-The servers above are built and run by the same person who will build yours. If you want Claude, Cursor or another AI agent to use your own API, database or internal tool, I can build the MCP server for it.
+The servers above are built and run by the same person who will build yours. If you want Claude, ChatGPT, Cursor or another AI agent to use your own API, database or internal tool, I can build the MCP server for it.
 
 | Package | Price | What you get |
 |---|---|---|
-| **Connect** | $75 | Set up and test one existing MCP server in one AI client, **or** a local server with up to 2 read-only tools for one API |
-| **Custom server** | $195 | One server for one API, database or tool: up to 5 tools, API key auth, tested in 2 AI clients |
-| **Hosted & listed** | $450 | Up to 8 tools, hosted on your own Cloudflare or Apify account, optional Official MCP Registry listing and pay-per-call billing |
+| **Starter server** | $80 | One server for one API or database, up to 3 read-only tools, runs locally, tested in one AI client |
+| **Hosted server** | $240 | Up to 6 tools, API key or token auth, hosted on your own Cloudflare or Apify account, tested in 2 AI clients, walkthrough video |
+| **Launch & earn** | $520 | Up to 10 tools, an Official MCP Registry listing under your name, and pay-per-call billing so others can pay to use it |
 
 Every build includes:
 - TypeScript (official MCP SDK) or Python, with full source you own
 - Read-only tools by default; write actions only where you approve them
 - Credentials kept in environment variables, never in code
 - A test report covering each tool, a setup guide and config snippets for your clients
+- 7 days of free fixes after delivery (14 days for Launch & earn)
 
 **To start:** [open a custom build request](https://github.com/Shoomaii/shoomaii-mcp-servers/issues/new?template=custom-mcp-server.yml) describing what the AI should connect to and do. The issue is public, so leave out keys and confidential details; we'll agree scope there and move the rest to a private channel. You can pay through Fiverr, Contra or a direct invoice.
 

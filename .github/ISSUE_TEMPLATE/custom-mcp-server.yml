@@ -32,6 +32,7 @@ body:
       label: Which AI clients will you use?
       options:
         - label: Claude Desktop / Claude Code
+        - label: ChatGPT
         - label: Cursor
         - label: VS Code / Windsurf
         - label: Other (say which below)
@@ -51,9 +52,9 @@ body:
     attributes:
       label: Rough budget
       options:
-        - "Connect: $75 (set up 1 existing server, or 2 read-only tools)"
-        - "Custom server: $195 (up to 5 tools)"
-        - "Hosted & listed: $450 (up to 8 tools, hosting, registry, billing)"
+        - "Starter server: $80 (up to 3 read-only tools, runs locally)"
+        - "Hosted server: $240 (up to 6 tools, hosted on your account)"
+        - "Launch & earn: $520 (up to 10 tools, registry listing, pay-per-call billing)"
         - Not sure / bigger project
     validations:
       required: true
