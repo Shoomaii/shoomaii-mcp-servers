@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Shoomaii/perspective-api-alternative",
+  "title": "Perspective API Alternative: Toxicity & Moderation API",
+  "description": "Perspective API replacement before the Dec 31, 2026 shutdown: multilingual toxicity scores.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/shoomaii/perspective-api-alternative",
+  "repository": {
+    "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
+    "source": "github",
+    "id": "1469802036",
+    "subfolder": "servers/perspective-api-alternative"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shoomaii--perspective-api-alternative.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
