@@ -62,6 +62,13 @@
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
+    },
+    "contact-info-dossier": {
+      "type": "streamable-http",
+      "url": "https://shoomaii--contact-info-dossier.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
     }
   }
 }
