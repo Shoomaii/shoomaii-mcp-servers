@@ -69,6 +69,13 @@
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
+    },
+    "store-return-shipping-policy-extractor": {
+      "type": "streamable-http",
+      "url": "https://shoomaii--store-return-shipping-policy-extractor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
     }
   }
 }

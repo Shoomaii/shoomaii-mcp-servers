@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Shoomaii/store-return-shipping-policy-extractor",
+  "title": "Store Return & Shipping Policy Extractor",
+  "description": "Store return & shipping terms as JSON: return window, return fees, free-shipping threshold, sources.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/shoomaii/store-return-shipping-policy-extractor",
+  "repository": {
+    "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
+    "source": "github",
+    "id": "1469802036",
+    "subfolder": "servers/store-return-shipping-policy-extractor"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shoomaii--store-return-shipping-policy-extractor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
