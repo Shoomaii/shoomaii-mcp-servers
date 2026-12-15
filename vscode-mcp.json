@@ -1,0 +1,89 @@
+{
+  "servers": {
+    "company-jobs-salaries": {
+      "type": "http",
+      "url": "https://shoomaii--ats-jobs-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "prediction-markets-odds": {
+      "type": "http",
+      "url": "https://shoomaii--prediction-markets-odds.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "prediction-markets-arb": {
+      "type": "http",
+      "url": "https://shoomaii--prediction-markets-arb.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "company-hiring-intelligence": {
+      "type": "http",
+      "url": "https://shoomaii--company-hiring-intelligence.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "podcast-newsletter-sponsors": {
+      "type": "http",
+      "url": "https://shoomaii--podcast-newsletter-sponsor-intel.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "us-warn-act-layoffs": {
+      "type": "http",
+      "url": "https://shoomaii--us-warn-act-layoffs.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "company-dossier": {
+      "type": "http",
+      "url": "https://shoomaii--company-dossier.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "saas-pricing-monitor": {
+      "type": "http",
+      "url": "https://shoomaii--saas-pricing-monitor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "perspective-api-alternative": {
+      "type": "http",
+      "url": "https://shoomaii--perspective-api-alternative.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "contact-info-dossier": {
+      "type": "http",
+      "url": "https://shoomaii--contact-info-dossier.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    },
+    "store-return-shipping-policy-extractor": {
+      "type": "http",
+      "url": "https://shoomaii--store-return-shipping-policy-extractor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:apify-token}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "apify-token",
+      "type": "promptString",
+      "description": "Apify API token",
+      "password": true
+    }
+  ]
+}

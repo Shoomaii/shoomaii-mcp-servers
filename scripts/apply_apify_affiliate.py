@@ -13,7 +13,9 @@ import re
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-APIFY_URL_RE = re.compile(r'https://apify\.com/shoomaii(?:/[a-z0-9-]+)?(?:\?[^\s)\]`"\'<>]*)?')
+APIFY_URL_RE = re.compile(
+    r'https://apify\.com/shoomaii(?=[/?#\s)\]`"\'<>.,;:!]|$)(?:[/?#][^\s)\]`"\'<>]*)?'
+)
 TARGET_EXTS = {'.md', '.txt'}
 
 
@@ -39,7 +41,8 @@ def process_roots(roots: list[Path], fpr: str, dry_run: bool) -> tuple[int, int]
             def _repl(match: re.Match[str]) -> str:
                 nonlocal count
                 old = match.group(0)
-                new = add_fpr(old, fpr)
+                url = old.rstrip('.,;:!')
+                new = add_fpr(url, fpr) + old[len(url):]
                 if new != old:
                     count += 1
                 return new
