@@ -74,6 +74,34 @@ https://mcp.apify.com/?actors=shoomaii/ats-jobs-actor,shoomaii/prediction-market
 
 ---
 
+## For AI Agents: Pay Per Use Without an Apify Account (Experimental)
+
+An AI agent can run all eleven Actors without signing up for Apify or having a person set up billing. It pays once through [Apify AGI](https://agi.apify.com) and gets a prepaid, spend-capped Apify API token that works like a regular one. All eleven Actors use limited permissions, which prepaid tokens require.
+
+1. **Read the current terms** at [agi.apify.com](https://agi.apify.com), then list the payment methods: `GET https://agi.apify.com/protocols`. Apify currently accepts x402 (USDC on Base or Solana), MPP (stablecoins on Tempo or Solana), a US-issued card sent over MPP, and Skyfire.
+2. **Buy a token** for $1 or more, for example `GET https://agi.apify.com/protocols/x402/prepaid-tokens?amount=1&currency=usd`. AGI answers with a payment challenge; pay it and repeat the request with the signed credential to receive the token. Agents with a Coinbase Agentic Wallet can follow Apify's [x402 skill](https://raw.githubusercontent.com/apify/awesome-skills/refs/heads/main/skills/apify-x402-agentic-wallet/SKILL.md).
+3. **Connect through Apify's MCP server** with the token as a Bearer header. Each Actor becomes its own tool, named like `shoomaii--company-dossier`:
+
+   ```json
+   {
+     "mcpServers": {
+       "shoomaii-data": {
+         "url": "https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor,shoomaii/prediction-markets-odds,shoomaii/prediction-markets-arb,shoomaii/company-hiring-intelligence,shoomaii/podcast-newsletter-sponsor-intel,shoomaii/us-warn-act-layoffs,shoomaii/company-dossier,shoomaii/saas-pricing-monitor,shoomaii/perspective-api-alternative,shoomaii/contact-info-dossier,shoomaii/store-return-shipping-policy-extractor",
+         "headers": {
+           "Authorization": "Bearer YOUR_PREPAID_TOKEN"
+         }
+       }
+     }
+   }
+   ```
+
+   Or call the REST API with the same header, for example `POST https://api.apify.com/v2/actors/shoomaii~contact-info-dossier/run-sync-get-dataset-items` with the Actor input as the JSON body. Each Actor's input is described at `https://apify.com/shoomaii/<actor-name>.md`.
+4. **Check the balance** any time: `GET https://agi.apify.com/prepaid-tokens/balance` with the same header.
+
+Each run is charged at the Actor's normal pay-per-event price, taken from the token's balance. Per [Apify's agentic payments docs](https://docs.apify.com/agents/payments) (checked December 2026): the balance is a hard spending cap, the token expires 14 days after purchase, unused balance is non-refundable, and a prepaid account is also capped at 1,000 compute units. Apify labels the feature experimental and may change it, so check those docs and AGI's own terms before paying. Treat the token like a password.
+
+---
+
 ## What Each Server Does
 
 ### 1. Company Jobs & Salaries (`io.github.Shoomaii/ats-jobs`)
@@ -154,7 +182,7 @@ Every build includes:
 
 ## Authentication & Billing
 
-All servers run remotely on Apify Standby. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii).
+All servers run remotely on Apify Standby. Calls authenticate with the caller's own Apify account (Bearer token or Apify MCP OAuth) and use transparent **Pay-Per-Event** pricing directly on the [Apify Store](https://apify.com/shoomaii). AI agents without an Apify account can pay with a prepaid token instead; see [For AI Agents](#for-ai-agents-pay-per-use-without-an-apify-account-experimental).
 
 ## License
 
