@@ -9,49 +9,49 @@
     },
     "prediction-markets-odds": {
       "type": "http",
-      "url": "https://shoomaii--prediction-markets-odds.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/prediction-markets-odds",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "prediction-markets-arb": {
       "type": "http",
-      "url": "https://shoomaii--prediction-markets-arb.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/prediction-markets-arb",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "company-hiring-intelligence": {
       "type": "http",
-      "url": "https://shoomaii--company-hiring-intelligence.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/company-hiring-intelligence",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "podcast-newsletter-sponsors": {
       "type": "http",
-      "url": "https://shoomaii--podcast-newsletter-sponsor-intel.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/podcast-newsletter-sponsor-intel",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "us-warn-act-layoffs": {
       "type": "http",
-      "url": "https://shoomaii--us-warn-act-layoffs.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/us-warn-act-layoffs",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "company-dossier": {
       "type": "http",
-      "url": "https://shoomaii--company-dossier.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/company-dossier",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
     },
     "saas-pricing-monitor": {
       "type": "http",
-      "url": "https://shoomaii--saas-pricing-monitor.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/saas-pricing-monitor",
       "headers": {
         "Authorization": "Bearer ${APIFY_TOKEN}"
       }
