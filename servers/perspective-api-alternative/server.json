@@ -3,7 +3,7 @@
   "name": "io.github.Shoomaii/perspective-api-alternative",
   "title": "Perspective API Alternative: Toxicity & Moderation API",
   "description": "Perspective API replacement before the Dec 31, 2026 shutdown: multilingual toxicity scores.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/shoomaii/perspective-api-alternative",
   "repository": {
     "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
@@ -18,7 +18,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations. No Apify account? An AI agent can buy a prepaid Apify token (experimental, from $1, see https://docs.apify.com/agents/payments) and use it through Apify's own MCP server: https://mcp.apify.com/?tools=shoomaii/perspective-api-alternative",
           "isRequired": true,
           "isSecret": true
         }

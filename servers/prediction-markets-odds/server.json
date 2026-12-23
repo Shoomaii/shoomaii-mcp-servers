@@ -3,7 +3,7 @@
   "name": "io.github.Shoomaii/prediction-markets-odds",
   "title": "Prediction Markets: Polymarket & Kalshi Odds",
   "description": "Live normalized Polymarket & Kalshi probabilities, bid/ask, 24h volume, and market close dates.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/shoomaii/prediction-markets-odds",
   "repository": {
     "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
@@ -14,11 +14,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://shoomaii--prediction-markets-odds.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/prediction-markets-odds",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations. No Apify account? An AI agent can buy a prepaid Apify token (experimental, from $1, see https://docs.apify.com/agents/payments) and use it here the same way.",
           "isRequired": true,
           "isSecret": true
         }

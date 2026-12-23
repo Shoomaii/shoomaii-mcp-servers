@@ -3,7 +3,7 @@
   "name": "io.github.Shoomaii/prediction-markets-arb",
   "title": "Prediction Markets Arbitrage & L2 Slippage",
   "description": "Cross-venue Polymarket & Kalshi arbitrage scanner with L2 orderbook slippage and resolution risk.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/shoomaii/prediction-markets-arb",
   "repository": {
     "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
@@ -14,11 +14,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://shoomaii--prediction-markets-arb.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=shoomaii/prediction-markets-arb",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations. No Apify account? An AI agent can buy a prepaid Apify token (experimental, from $1, see https://docs.apify.com/agents/payments) and use it here the same way.",
           "isRequired": true,
           "isSecret": true
         }

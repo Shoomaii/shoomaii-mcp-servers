@@ -3,7 +3,7 @@
   "name": "io.github.Shoomaii/ats-jobs",
   "title": "Company Jobs & Salaries (6 ATS Platforms)",
   "description": "Live open jobs, salaries & seniority from Greenhouse, Lever, Ashby, SmartRecruiters & Recruitee",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/shoomaii/ats-jobs-actor",
   "repository": {
     "url": "https://github.com/Shoomaii/shoomaii-mcp-servers",
@@ -18,7 +18,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "description": "Bearer <YOUR_APIFY_TOKEN> from https://console.apify.com/settings/integrations. No Apify account? An AI agent can buy a prepaid Apify token (experimental, from $1, see https://docs.apify.com/agents/payments) and use it through Apify's own MCP server: https://mcp.apify.com/?tools=shoomaii/ats-jobs-actor",
           "isRequired": true,
           "isSecret": true
         }
